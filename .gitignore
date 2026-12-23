@@ -1,0 +1,11 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+Content/*
+!Content/MOBA/
+!Content/__ExternalActors__/
+!Content/__ExternalObjects__/
